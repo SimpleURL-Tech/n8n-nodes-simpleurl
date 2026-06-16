@@ -37,7 +37,7 @@
       "dist/credentials/SimpleUrlApi.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/SimpleUrl/SimpleUrl.node.js"
+      "dist/nodes/simpleurlNode/Simpleurl.node.js"
     ]
   },
   "devDependencies": {
